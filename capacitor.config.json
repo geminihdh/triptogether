@@ -1,0 +1,7 @@
+{
+  "appId": "com.family.ourtrip",
+  "appName": "우리들의 여행",
+  "webDir": "docs",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}
